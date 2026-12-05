@@ -1,6 +1,6 @@
 # Studio Psicoterapia – sito web
 
-Sito dello studio di psicoterapia del Dott. Giuseppe Di Somma, Psicologo Psicoterapeuta (Napoli).
+Sito dello studio di psicoterapia di Giuseppe Di Somma, Psicologo Psicoterapeuta (Napoli).
 
 È un **sito statico** (solo HTML, CSS e JavaScript, nessuna libreria): si pubblica gratis con
 GitHub Pages su https://giuseppedisomma.github.io/studio-psicoterapia/
